@@ -13,7 +13,7 @@ We are a Saudi-focused recruitment partner helping startups hire faster and smar
 
 <br>
 
-[mawhub.io](https://mawhub.io) &nbsp;·&nbsp; [marketing@mawhub.io](mailto:marketing@mawhub.io)
+[mawhub.io](https://mawhub.io) &nbsp;·&nbsp; [Docs](https://docs.mawhub.io) &nbsp;·&nbsp; [Status](https://status.mawhub.io) &nbsp;·&nbsp; [marketing@mawhub.io](mailto:marketing@mawhub.io)
 
 </div>
 
@@ -24,6 +24,13 @@ We are a Saudi-focused recruitment partner helping startups hire faster and smar
 - **Talent search.** We find, screen and shortlist the right people, so your team hires faster.
 - **Embedded recruitment teams.** Recruiters who work as part of your team.
 - **Bespoke packages.** A hiring plan built around your roles.
+
+## Our products
+
+- **Recruit.** The recruiter workspace: publish roles, share the apply link, review applicants and move them through hiring.
+- **Maw.** The assistant inside Recruit.
+- **Maw extension.** Saves a LinkedIn profile into a role and helps write the first message.
+- **Tal interviews.** Video interviews: a set of questions candidates answer on their own time.
 
 <br>
 
